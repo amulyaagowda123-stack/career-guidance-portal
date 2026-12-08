@@ -1,0 +1,6 @@
+{
+  "name": "Meridian — Career Guidance & Information Portal",
+  "description": "Comprehensive career guidance portal featuring aptitude test directories, timed practice simulations, live course and scholarship alerts, and placement benchmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
